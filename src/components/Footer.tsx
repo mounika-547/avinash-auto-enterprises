@@ -169,7 +169,7 @@ const Footer = () => {
             "Engine Components",
             "Engine Oils",
             "Bike Accessories",
-          ].map((product, index) => (
+          ].map((product,) => (
             <motion.a
               key={product}
               href="#products"
